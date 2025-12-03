@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<span>jsonString = '{"name":"Samir","age":20}'</span>
+<br>
+
+<script>
+
+
+
+ 
+
+const jsonString = '{"name":"Samir","age":20}';
+
+const obj = JSON.parse(jsonString);
+
+document.write(obj.name + "<br>"); // Output: Samir
+document.write(obj.age);  // Output: 20
+
+</script>
+
+<br>
+
+<pre>obj2 = { name: "Samir", age: 20 };</pre>
+
+
+
+<script>
+
+
+const obj2 = { name: "Samir", age: 20 };
+
+const jsonString2 = JSON.stringify(obj);
+
+document.write(jsonString2);
+
+
+</script>
+
+
+
+
+</body>
+</html>
